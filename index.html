@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Funcionários</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>DEPARTAMENTO FUNCIONÁRIO</h1>
+
+    <form id="formulario" class="form-container">
+      
+
+      <div class="campo">
+        <label>Nome do Funcionário:</label>
+        <input id="funcionario" type="text" required />
+      </div>
+
+      <div class="campo">
+        <label>Salário:</label>
+        <input type="text" id="salario" required />
+      </div>
+
+      <select name="Departamento" id="departamentos"> </select>
+      
+
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="cards"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
